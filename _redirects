@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects/rewrites
+# Serve client.json at /client (CIMD spec requires no extension)
+/client                /client.json        200
+/.well-known/oauth-client  /client.json    200

@@ -1,0 +1,23 @@
+# OAuth CIMD endpoint
+/client
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+# Alt CIMD discovery
+/.well-known/oauth-client
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+
+# Resource index
+/resources.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+# Security headers for all pages
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

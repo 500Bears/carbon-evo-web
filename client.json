@@ -1,0 +1,13 @@
+{
+  "client_id": "https://carbon-evo.pages.dev/client",
+  "client_name": "Carbon-Evo — Fernando Pitso",
+  "client_uri": "https://carbon-evo.pages.dev",
+  "logo_uri": "https://carbon-evo.pages.dev/assets/avatar.png",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "openid profile email",
+  "token_endpoint_auth_method": "none",
+  "redirect_uris": [
+    "https://carbon-evo.pages.dev/callback"
+  ]
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon-Evo Hub | Fernando Pitso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #e2e8f0; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .accent-text { color: #38bdf8; }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; border-color: #38bdf8; }
+    </style>
+</head>
+<body class="min-h-screen font-sans">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row justify-between items-center mb-16 gap-6">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 rounded-full bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center text-2xl font-bold">CP</div>
+                <div>
+                    <h1 class="text-3xl font-bold tracking-tight">Carbon-Evo <span class="accent-text">Hub</span></h1>
+                    <p class="text-slate-400">AI Research & Build Lab by Fernando Pitso</p>
+                </div>
+            </div>
+            <nav class="flex gap-4">
+                <a href="/client" class="glass px-4 py-2 rounded-lg text-sm hover:bg-slate-800 transition">OAuth CIMD</a>
+                <a href="/resources.json" class="glass px-4 py-2 rounded-lg text-sm hover:bg-slate-800 transition">Resource Index</a>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Project Stats -->
+            <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="glass p-6 rounded-2xl card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i class="fas fa-server text-2xl accent-text"></i>
+                        <span class="bg-green-500/20 text-green-400 text-xs px-2 py-1 rounded-full">3 Active</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">MCP Servers</h3>
+                    <p class="text-slate-400 text-sm mb-4">Open-source Model Context Protocol servers for web search, weather, and data.</p>
+                    <ul class="text-xs space-y-2">
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> duckduckgo-search</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> weather-openmeteo</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> sqlite-local</li>
+                    </ul>
+                </div>
+
+                <div class="glass p-6 rounded-2xl card-hover">
+                    <div class="flex justify-between items-start mb-4">
+                        <i class="fas fa-robot text-2xl accent-text"></i>
+                        <span class="bg-blue-500/20 text-blue-400 text-xs px-2 py-1 rounded-full">Deploying</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Autonomous Agents</h3>
+                    <p class="text-slate-400 text-sm">KOUMAN (Prospector) and KOFI (News Digest) operating via OODA loops.</p>
+                </div>
+
+                <div class="glass p-6 rounded-2xl col-span-full">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-id-card accent-text"></i> Unified Identity
+                    </h3>
+                    <p class="text-slate-400 text-sm mb-6">
+                        Self-hosted OAuth Client ID Metadata Document (CIMD) for seamless integration with AI agents and platforms.
+                    </p>
+                    <code class="block bg-black/40 p-4 rounded-lg text-xs text-sky-300 border border-slate-700">
+                        GET https://carbon-evo.pages.dev/client
+                    </code>
+                </div>
+            </div>
+
+            <!-- Sidebar / Links -->
+            <div class="space-y-6">
+                <div class="glass p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold mb-4 tracking-tight">Connect</h3>
+                    <div class="flex flex-col gap-3">
+                        <a href="https://github.com/500Bears" class="flex items-center gap-3 text-slate-400 hover:text-white transition">
+                            <i class="fab fa-github w-5"></i> GitHub
+                        </a>
+                        <a href="https://ae.linkedin.com/in/fernandopitso" class="flex items-center gap-3 text-slate-400 hover:text-white transition">
+                            <i class="fab fa-linkedin w-5"></i> LinkedIn
+                        </a>
+                        <a href="https://carbon-evo.slack.com/" class="flex items-center gap-3 text-slate-400 hover:text-white transition">
+                            <i class="fab fa-slack w-5"></i> Slack
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold mb-4 tracking-tight">Stack</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-1 rounded uppercase tracking-wider">Cloudflare Pages</span>
+                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-1 rounded uppercase tracking-wider">Node.js</span>
+                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-1 rounded uppercase tracking-wider">MCP</span>
+                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-1 rounded uppercase tracking-wider">SQLite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 Carbon-Evo &middot; Dubai, UAE</p>
+        </footer>
+    </div>
+</body>
+</html>

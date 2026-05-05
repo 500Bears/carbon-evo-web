@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /client
+Allow: /resources.json
+
+Sitemap: https://carbon-evo.pages.dev/sitemap.xml

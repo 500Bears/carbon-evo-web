@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "owner": "Fernando Pitso",
+  "organization": "Carbon-Evo",
+  "mcp_servers": [
+    {
+      "name": "duckduckgo-search-local",
+      "type": "open-source",
+      "description": "Privacy-focused web search via DuckDuckGo",
+      "repository": "https://github.com/500Bears/carbon-evo-web",
+      "capabilities": ["search"],
+      "status": "active"
+    },
+    {
+      "name": "weather-openmeteo",
+      "type": "open-source",
+      "description": "Free real-time weather data via Open-Meteo",
+      "repository": "https://github.com/500Bears/carbon-evo-web",
+      "capabilities": ["get_forecast"],
+      "status": "active"
+    },
+    {
+      "name": "sqlite-local",
+      "type": "open-source",
+      "description": "Local SQLite relational database interface",
+      "repository": "https://github.com/500Bears/carbon-evo-web",
+      "capabilities": ["query", "list_tables"],
+      "status": "active"
+    }
+  ],
+  "agents": [
+    {
+      "name": "KOUMAN",
+      "role": "Prospector",
+      "description": "AI lead generation agent"
+    },
+    {
+      "name": "KOFI",
+      "role": "News Digest",
+      "description": "Strategic engineering digest agent"
+    }
+  ],
+  "infrastructure": {
+    "hosting": "Cloudflare Pages",
+    "deployment": "GitHub Actions / Auto-deploy"
+  }
+}
